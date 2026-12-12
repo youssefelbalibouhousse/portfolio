@@ -24,8 +24,17 @@
     revealables.forEach((el) => observer.observe(el));
   }
 
-  /* ── En-tête compact au défilement ──────────────────────────────────── */
+  /* ── En-tête compact au défilement + hauteur exacte du bandeau ──────── */
+  const bar = document.querySelector(".bar");
   const nav = document.getElementById("nav");
+  if (bar) {
+    const syncBarHeight = () => {
+      document.documentElement.style.setProperty("--bar-h", `${Math.ceil(bar.getBoundingClientRect().height)}px`);
+    };
+    syncBarHeight();
+    window.addEventListener("resize", syncBarHeight, { passive: true });
+    if ("ResizeObserver" in window) new ResizeObserver(syncBarHeight).observe(bar);
+  }
   if (nav) {
     const onScroll = () => nav.classList.toggle("is-stuck", window.scrollY > 12);
     onScroll();
@@ -92,14 +101,20 @@
   /* ── Visionneuse de captures ────────────────────────────────────────── */
   const lightbox = document.getElementById("lightbox");
   const lightboxImg = document.getElementById("lightbox-img");
+  const lightboxCaption = document.getElementById("lightbox-caption");
   const lightboxClose = document.getElementById("lightbox-close");
 
   if (lightbox && lightboxImg && typeof lightbox.showModal === "function") {
     document.querySelectorAll("[data-zoom]").forEach((trigger) => {
       trigger.addEventListener("click", () => {
         const source = trigger.querySelector("img");
+        const caption = trigger.dataset.caption || trigger.closest("figure")?.querySelector("figcaption")?.textContent?.trim() || "";
         lightboxImg.src = trigger.dataset.zoom;
         lightboxImg.alt = source ? source.alt : "";
+        if (lightboxCaption) {
+          lightboxCaption.textContent = caption;
+          lightboxCaption.hidden = !caption;
+        }
         lightbox.showModal();
         lightboxClose?.focus();
       });

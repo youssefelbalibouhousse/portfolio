@@ -1,7 +1,8 @@
 # Portfolio — Youssef El Balibouhousse
 
-Site vitrine statique (HTML + CSS + JS, sans build) présentant les cinq projets
-épinglés du profil GitHub : **LocalArabi_RAG**, **NeuroPlanner**, **SilenceLess**,
+Site vitrine statique (HTML + CSS + JS, sans build) présentant le profil
+**Ingénieur Logiciel & IA · Forward Deployed Engineer** et sept projets livrés :
+**Al-Warrâq**, **Talaqa**, **LocalArabi_RAG**, **NeuroPlanner**, **SilenceLess**,
 **ARChecker** et **DroneApp**.
 
 ## Charte graphique
@@ -40,7 +41,7 @@ index.html            # tout le contenu
 .nojekyll             # désactive le traitement Jekyll sur GitHub Pages
 assets/styles.css     # charte, composants, responsive, prefers-reduced-motion
 assets/app.js         # révélations, menu mobile, spotlight, accordéon FAQ, visionneuse
-assets/img/           # captures réelles (NeuroPlanner) + schéma d'onde (SilenceLess)
+assets/img/           # captures réelles (Al-Warrâq, Talaqa, NeuroPlanner) + schéma d'onde (SilenceLess)
 ```
 
 ## À personnaliser

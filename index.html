@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#06110B">
-<title>Youssef El Balibouhousse — Développeur full-stack, systèmes d’IA</title>
-<meta name="description" content="Portfolio de Youssef El Balibouhousse, développeur full-stack : systèmes d'IA en local pour la souveraineté des données, et sur GCP quand la charge demande de l'échelle. RAG arabe, audit par LLM, Rust, Spring Boot.">
+<title>Youssef El Balibouhousse — Ingénieur Logiciel &amp; IA · Forward Deployed Engineer</title>
+<meta name="description" content="Portfolio de Youssef El Balibouhousse, Ingénieur Logiciel &amp; IA (Forward Deployed Engineer) : systèmes d'IA en local pour la souveraineté des données, et sur le cloud à l'échelle. RAG zéro-hallucination (Al-Warrâq), PWA vocale (Talaqa), Spring AI, Rust/Tauri.">
 <meta name="author" content="Youssef El Balibouhousse">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Youssef El Balibouhousse — Développeur full-stack, systèmes d’IA">
-<meta property="og:description" content="IA en local pour la souveraineté des données, et sur le cloud (GCP) pour la puissance de calcul. RAG arabe, audit par LLM, encodage Rust, Spring Boot.">
+<meta property="og:title" content="Youssef El Balibouhousse — Ingénieur Logiciel &amp; IA · Forward Deployed Engineer">
+<meta property="og:description" content="Systèmes d'IA de bout en bout, du cadrage métier à la production : RAG zéro-hallucination (Al-Warrâq), PWA IA vocale (Talaqa), audit Spring AI, encodage Rust.">
 <meta property="og:locale" content="fr_FR">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2306110B'/%3E%3Cpath d='M18 18l14 16 14-16M32 34v14' stroke='%233BE294' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,7 +27,7 @@
   <div class="bar__inner">
     <p class="bar__msg">
       <span class="bar__dot" aria-hidden="true"></span>
-      Disponible pour un poste de développeur full-stack — réponse sous 24&nbsp;h.
+      Disponible — Ingénieur Logiciel &amp; IA · Forward Deployed (FDE) — réponse sous 24&nbsp;h.
     </p>
     <a class="btn btn--sm btn--dark bar__cta" href="#contact">Me contacter</a>
   </div>
@@ -68,7 +68,7 @@
       <div class="hero__copy">
         <p class="eyebrow eyebrow--em" data-reveal>
           <span class="dot" aria-hidden="true"></span>
-          Développeur full-stack · Systèmes d’IA
+          Ingénieur Logiciel &amp; IA · Forward Deployed
         </p>
 
         <h1 class="hero__title" data-reveal style="--d:60ms">
@@ -76,59 +76,59 @@
         </h1>
 
         <p class="hero__lead" data-reveal style="--d:120ms">
-          Je mets en place des systèmes d’IA <strong>en local</strong> pour une souveraineté maximale
-          sur les données — et <strong>dans le cloud</strong>, quand la charge demande la puissance
-          des grandes infrastructures.
+          Je conçois et déploie des systèmes d’IA de bout en bout — <strong>en local</strong> pour une
+          souveraineté maximale sur les données, et <strong>dans le cloud</strong> quand l’usage demande
+          la puissance des grandes infrastructures.
         </p>
 
         <p class="hero__sub" data-reveal style="--d:180ms">
-          Local quand la donnée est sensible, GCP quand il faut de l’échelle. Trois ans de Java et
-          Spring&nbsp;Boot chez GRDF, du prototype Python au service déployé.
+          Trois ans d’ingénierie logicielle Java &amp; Spring&nbsp;Boot chez GRDF, du cadrage métier à
+          la mise en production&nbsp;: RAG zéro-hallucination, PWA IA vocale, API typées et outils desktop.
         </p>
 
         <div class="hero__actions" data-reveal style="--d:240ms">
-          <a class="btn btn--lg btn--em btn--pulse" href="#projets">Voir les 5 projets</a>
+          <a class="btn btn--lg btn--em btn--pulse" href="#projets">Voir les 7 projets</a>
           <a class="btn btn--lg btn--glass" href="#contact">Me contacter</a>
         </div>
 
         <ul class="hero__facts" data-reveal style="--d:300ms">
-          <li>5 projets livrés</li>
-          <li>Local par défaut</li>
-          <li>Cloud (GCP) à l’échelle</li>
-          <li>Python · Java · Rust</li>
+          <li>7 projets livrés</li>
+          <li>Local &amp; Cloud HTTPS</li>
+          <li>RAG zéro-hallucination</li>
+          <li>Python · Java · TS · Rust</li>
         </ul>
       </div>
 
       <div class="hero__panel" data-reveal style="--d:200ms">
-        <div class="term" role="img" aria-label="Exemple de session : statut de l’index, puis réponse citée d’un document">
+        <div class="term" role="img" aria-label="Exemple de session Al-Warrâq : vérification déterministe page et ligne d'une citation arabe">
           <div class="term__bar">
             <span class="term__dot" aria-hidden="true"></span>
             <span class="term__dot" aria-hidden="true"></span>
             <span class="term__dot" aria-hidden="true"></span>
-            <span class="term__name">localarabi_rag — ollama</span>
+            <span class="term__name">al-warraq — verified-rag</span>
           </div>
-          <pre class="term__body"><code><span class="c-dim">$</span> python scripts/build_kb.py --status
-<span class="c-em">→</span> 3 documents · 412 chunks · à jour
+          <pre class="term__body"><code><span class="c-dim">$</span> curl -s localhost:8000/api/chat \
+    -d '{"q":"Essuyage de la tête (4 madhhabs)"}'
 
-<span class="c-dim">$</span> curl -s localhost:8000/ask \
-    -d '{"q":"ما حكم صلاة الجماعة؟"}'
-
-<span class="c-gold">{</span> "reponse": "…",
+<span class="c-gold">{</span> "verified_citations": <span class="c-em">4</span>,
+  "rejected_quotes": <span class="c-em">0</span>,
   "sources": [
-    { "fichier": "boukhari.epub",
-      "page": 42, "lignes": <span class="c-em">"118-124"</span> }
+    { "ouvrage": "Al-Hidâyah (Hanafi)",
+      "ref": <span class="c-em">"T.1 · p.13 · l.5"</span>,
+      "verbatim": <span class="c-gold">true</span> }
   ]
 <span class="c-gold">}</span>
 
-<span class="c-dim"># 0 requête sortie de la machine</span></code></pre>
+<span class="c-dim"># Vérificateur déterministe · 0 citation inventée</span></code></pre>
         </div>
 
         <div class="hero__badges">
           <span class="chip">FastAPI</span>
-          <span class="chip">ChromaDB</span>
-          <span class="chip">Ollama</span>
+          <span class="chip">pgvector</span>
+          <span class="chip">Next.js · React</span>
           <span class="chip">Spring AI</span>
-          <span class="chip">Tauri</span>
+          <span class="chip">Ollama</span>
+          <span class="chip">Rust · Tauri</span>
         </div>
       </div>
     </div>
@@ -136,28 +136,26 @@
 
   <div class="ticker" aria-hidden="true">
     <div class="ticker__track">
+      <span>Al-Warrâq · Zero-Hallucination RAG</span><span class="sep">◆</span>
+      <span>PostgreSQL · pgvector · pg_trgm</span><span class="sep">◆</span>
+      <span>Talaqa · Whisper STT + Edge-TTS</span><span class="sep">◆</span>
+      <span>Next.js 15 · React 19 PWA</span><span class="sep">◆</span>
+      <span>Caddy HTTPS · Docker</span><span class="sep">◆</span>
       <span>RAG local · bge-m3</span><span class="sep">◆</span>
       <span>GCP · Vertex AI</span><span class="sep">◆</span>
       <span>Spring AI structured output</span><span class="sep">◆</span>
-      <span>Rust en flux</span><span class="sep">◆</span>
-      <span>ChromaDB</span><span class="sep">◆</span>
-      <span>Apache POI</span><span class="sep">◆</span>
-      <span>CustomTkinter</span><span class="sep">◆</span>
-      <span>Tesseract OCR</span><span class="sep">◆</span>
-      <span>Docker multi-étapes</span><span class="sep">◆</span>
-      <span>JWT · rate limiting</span><span class="sep">◆</span>
-      <span>hit@k · MRR</span><span class="sep">◆</span>
+      <span>Rust · Tauri en flux</span><span class="sep">◆</span>
+      <span>hit@k · MRR · pytest</span><span class="sep">◆</span>
+      <span>Al-Warrâq · Zero-Hallucination RAG</span><span class="sep">◆</span>
+      <span>PostgreSQL · pgvector · pg_trgm</span><span class="sep">◆</span>
+      <span>Talaqa · Whisper STT + Edge-TTS</span><span class="sep">◆</span>
+      <span>Next.js 15 · React 19 PWA</span><span class="sep">◆</span>
+      <span>Caddy HTTPS · Docker</span><span class="sep">◆</span>
       <span>RAG local · bge-m3</span><span class="sep">◆</span>
       <span>GCP · Vertex AI</span><span class="sep">◆</span>
       <span>Spring AI structured output</span><span class="sep">◆</span>
-      <span>Rust en flux</span><span class="sep">◆</span>
-      <span>ChromaDB</span><span class="sep">◆</span>
-      <span>Apache POI</span><span class="sep">◆</span>
-      <span>CustomTkinter</span><span class="sep">◆</span>
-      <span>Tesseract OCR</span><span class="sep">◆</span>
-      <span>Docker multi-étapes</span><span class="sep">◆</span>
-      <span>JWT · rate limiting</span><span class="sep">◆</span>
-      <span>hit@k · MRR</span><span class="sep">◆</span>
+      <span>Rust · Tauri en flux</span><span class="sep">◆</span>
+      <span>hit@k · MRR · pytest</span><span class="sep">◆</span>
     </div>
   </div>
 
@@ -175,19 +173,19 @@
       <div class="stats">
         <div class="stat" data-reveal style="--d:0ms">
           <span class="stat__num">3&nbsp;<small>ans</small></span>
-          <span class="stat__lbl">d’ingénierie Java &amp; Spring&nbsp;Boot en environnement industriel — GRDF</span>
+          <span class="stat__lbl">d’ingénierie logicielle Java &amp; Spring&nbsp;Boot en environnement industriel — GRDF</span>
         </div>
         <div class="stat" data-reveal style="--d:80ms">
-          <span class="stat__num">5</span>
-          <span class="stat__lbl">projets épinglés, tous fonctionnels</span>
+          <span class="stat__num">7</span>
+          <span class="stat__lbl">produits livrés, de l’architecture jusqu’à la mise en production</span>
         </div>
         <div class="stat" data-reveal style="--d:160ms">
           <span class="stat__num">100&nbsp;%</span>
-          <span class="stat__lbl">de souveraineté sur les données sensibles, par défaut</span>
+          <span class="stat__lbl">de traçabilité sur les réponses IA (vérification déterministe page &amp; ligne)</span>
         </div>
         <div class="stat" data-reveal style="--d:240ms">
-          <span class="stat__num">0</span>
-          <span class="stat__lbl">clé API nécessaire pour lancer les démos locales</span>
+          <span class="stat__num">39</span>
+          <span class="stat__lbl">tests automatisés sur les deux derniers systèmes IA (Al-Warrâq &amp; Talaqa)</span>
         </div>
       </div>
     </div>
@@ -196,21 +194,205 @@
   <section class="sec" id="projets">
     <div class="wrap">
       <header class="sec__head" data-reveal>
-        <p class="eyebrow eyebrow--em"><span class="dot" aria-hidden="true"></span>Projets épinglés</p>
-        <h2 class="h2">Cinq produits, cinq problèmes réels.</h2>
+        <p class="eyebrow eyebrow--em"><span class="dot" aria-hidden="true"></span>Projets sélectionnés</p>
+        <h2 class="h2">Sept produits, sept contraintes réelles.</h2>
         <p class="lead">
-          Un corpus arabe qui doit citer ses pages. Un rapport Excel qui doit être audité sans
-          envoyer les données d’un client. Un enregistrement de trois heures qui doit tenir dans
-          un téléphone. Chaque projet part d’une contrainte, pas d’une envie de framework.
+          Un moteur RAG sur des textes classiques arabes où aucune hallucination n’est tolérée.
+          Une PWA vocale pour pratiquer l’arabe MSA au quotidien sur iPhone. Un rapport Excel audité
+          sans fuite de données client. Chaque projet part d’une contrainte terrain, pas d’une envie de framework.
         </p>
       </header>
 
       <div class="projects">
 
+        <article class="project project--featured project--showcase" data-spotlight data-reveal>
+          <div class="project__main">
+            <p class="project__meta">
+              <span class="tag tag--em">01 · IA / RAG Zéro-Hallucination</span>
+              <span class="tag tag--gold">Produit phare</span>
+              <span class="project__year">2026</span>
+            </p>
+            <h3 class="project__title">Al-Warrâq <span style="font-weight:600;opacity:.72">(الوَرَّاق)</span></h3>
+            <p class="project__desc">
+              Assistant de recherche documentaire multilingue (<strong>FR / EN / AR</strong>) sur les grands ouvrages
+              classiques sunnites d’<em>Al-Maktaba Al-Shamila</em> (4 madhhabs, Hadith, Tafsîr, ’Aqîda, Finance &amp; Mu’âmalât).
+              Conçu avec une tolérance zéro sur les hallucinations&nbsp;: chaque citation affichée est prouvée mot pour mot
+              dans la page SQL originale avant restitution.
+            </p>
+            <ul class="project__list">
+              <li><strong>Vérificateur déterministe Page &amp; Ligne</strong> — <code>verify_quote_against_page</code> prouve que chaque citation arabe renvoyée par le LLM existe verbatim (indépendamment des voyelles/<em>tashkîl</em>) dans la page source, calcule <code>line_start–line_end</code> et rejette automatiquement toute citation non vérifiée&nbsp;; sans source, l’assistant refuse de répondre.</li>
+              <li><strong>Récupération hybride équilibrée par madhhab</strong> — expansion terminologique FR/EN → arabe classique, pré-filtrage SQL indexé (<code>pg_trgm</code> GIN + <code>pgvector</code>), scoring lexical résistant aux affixes et couverture équilibrée des 4 écoles (Hanafite, Malikite, Chafiite, Hanbalite).</li>
+              <li><strong>Double mode &amp; lecteur split-view</strong> — bascule entre <em>Synthèse sourcée</em> (marqueurs <code>[1]</code>–<code>[4]</code> cliquables) et <em>Extraits bruts</em> (zéro reformulation IA) ; panneau droit en police <em>Amiri</em> avec lignes numérotées, surlignage synchronisé dans la page arabe <strong>et</strong> dans la traduction académique FR/EN, notes (<em>hawâshî</em>) et lien direct <code>shamela.ws</code>.</li>
+              <li><strong>Sécurité &amp; durcissement Docker</strong> — PostgreSQL isolé dans le réseau Docker interne sans port exposé, authentification proxy <code>X-Proxy-Secret</code> en temps constant (<code>hmac.compare_digest</code>), limitation de débit à fenêtre glissante et en-têtes HTTP durcis.</li>
+            </ul>
+
+            <div class="metrics" aria-label="Résultats mesurables d'Al-Warrâq">
+              <div class="metric">
+                <span class="metric__val">100&nbsp;%</span>
+                <span class="metric__lbl">citations vérifiées mot pour mot (page &amp; ligne exactes)</span>
+              </div>
+              <div class="metric">
+                <span class="metric__val">37</span>
+                <span class="metric__lbl">ouvrages classiques &amp; finance curatés (IDs Shamela)</span>
+              </div>
+              <div class="metric">
+                <span class="metric__val">15</span>
+                <span class="metric__lbl">tests automatisés pytest (RAG, vérificateur, sécurité)</span>
+              </div>
+            </div>
+
+            <div class="project__foot">
+              <ul class="stack">
+                <li>Python</li><li>FastAPI</li><li>PostgreSQL · pgvector</li><li>Next.js 15</li><li>TypeScript</li><li>Tailwind</li><li>Docker</li><li>DeepSeek / ONNX</li><li>pytest</li>
+              </ul>
+              <a class="btn btn--sm btn--em" href="#contact">
+                Dépôt privé · Démo sur demande
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <aside class="project__aside">
+            <div class="shot-stack">
+              <figure class="shot">
+                <button class="shot__btn shot__btn--wide" type="button"
+                        data-zoom="assets/img/al-warraq-light.png"
+                        data-caption="Al-Warrâq (Parchemin &amp; Émeraude) — Synthèse comparative des 4 madhhabs avec badges [1]–[4] cliquables et lecteur de page arabe surlignant exactement la ligne 5 d'Al-Hidâyah (T.1, p.13)."
+                        aria-label="Agrandir la capture d’écran d’Al-Warrâq en mode Parchemin split-view">
+                  <img src="assets/img/al-warraq-light.png"
+                       alt="Interface Al-Warrâq en mode Parchemin : synthèse sourcée des 4 madhhabs à gauche et lecteur de page arabe avec ligne 5 surlignée à droite"
+                       width="1440" height="900" loading="lazy" decoding="async">
+                  <span class="shot__hint" aria-hidden="true">
+                    <svg class="ico" viewBox="0 0 24 24"><path d="M4 9V5a1 1 0 0 1 1-1h4M20 9V5a1 1 0 0 0-1-1h-4M4 15v4a1 1 0 0 0 1 1h4M20 15v4a1 1 0 0 1-1 1h-4"/></svg>
+                    Agrandir
+                  </span>
+                </button>
+                <figcaption>Vue split-view (Parchemin &amp; Émeraude) — synthèse sourcée des 4 madhhabs + lecteur arabe ligne par ligne (T.1 · p.13 · l.5).</figcaption>
+              </figure>
+
+              <figure class="shot">
+                <button class="shot__btn shot__btn--wide" type="button"
+                        data-zoom="assets/img/al-warraq-dark.png"
+                        data-caption="Al-Warrâq (Mode Nuit Émeraude) — Cartes de citations vérifiées (texte arabe verbatim + traduction fidèle) et traduction académique de la page avec passage cité surligné de façon synchronisée."
+                        aria-label="Agrandir la capture d’écran d’Al-Warrâq en mode Nuit Émeraude">
+                  <img src="assets/img/al-warraq-dark.png"
+                       alt="Interface Al-Warrâq en mode Nuit Émeraude : cartes sources vérifiées et traduction académique avec passage cité surligné"
+                       width="1440" height="900" loading="lazy" decoding="async">
+                  <span class="shot__hint" aria-hidden="true">
+                    <svg class="ico" viewBox="0 0 24 24"><path d="M4 9V5a1 1 0 0 1 1-1h4M20 9V5a1 1 0 0 0-1-1h-4M4 15v4a1 1 0 0 0 1 1h4M20 15v4a1 1 0 0 1-1 1h-4"/></svg>
+                    Agrandir
+                  </span>
+                </button>
+                <figcaption>Mode Nuit Émeraude — citations verbatim + traduction académique à la demande avec surlignage synchronisé.</figcaption>
+              </figure>
+            </div>
+
+            <div class="mini mini--gold">
+              <p class="mini__lbl">Résultat</p>
+              <p class="mini__txt"><strong>Zéro hallucination tolérée&nbsp;:</strong> une recherche comparative qui prenait des heures dans les volumes imprimés aboutit en quelques secondes, avec preuve vérifiable page, ligne et lien <code>shamela.ws</code>.</p>
+            </div>
+          </aside>
+        </article>
+
+        <article class="project project--featured project--showcase" data-spotlight data-reveal>
+          <div class="project__main">
+            <p class="project__meta">
+              <span class="tag tag--em">02 · PWA IA Vocale &amp; EdTech</span>
+              <span class="tag tag--gold">Déployé en prod</span>
+              <span class="project__year">2026</span>
+            </p>
+            <h3 class="project__title">Talaqa <span style="font-weight:600;opacity:.72">(طَلَاقَة)</span></h3>
+            <p class="project__desc">
+              Application web mobile-first (<strong>PWA iPhone, Android &amp; Desktop</strong>) dédiée à la pratique quotidienne
+              de l’arabe moderne standard (MSA / <em>Fusha</em>) par la mise en situation, l’échange écrit ou vocal,
+              la correction grammaticale ciblée et l’étude de récits audio.
+            </p>
+            <ul class="project__list">
+              <li><strong>Boucle pédagogique en 3 temps</strong> — <em>Atelier de construction</em> (3 structures modulables + briques écoutables) → <em>Dialogue immersif</em> (6 scénarios du quotidien + sujet libre, harakat réglables&nbsp;: complets, partiels ou sans voyelles) → <em>Coach grammatical non-intrusif</em> validé par schémas Pydantic.</li>
+              <li><strong>Pipeline vocal faible latence</strong> — enregistrement micro compatible Safari iOS transcrit via <strong>Groq Whisper STT</strong>, réponse IA + synthèse vocale <strong>Microsoft Edge-TTS</strong> (<code>ar-SA-HamedNeural</code>, vitesse lente ou normale) renvoyée en Base64 dans le même tour HTTP.</li>
+              <li><strong>Module «&nbsp;Histoires &amp; Textes&nbsp;» (قِصَصٌ وَنُصُوصٌ)</strong> — récits générés ou textes collés adaptés du niveau A1 à C1, mode <strong>Écoute seule</strong> pour la compréhension orale pure, vocabulaire cliquable et évaluation écrite ou orale de 3 questions avec réponse modèle.</li>
+              <li><strong>Mémoire pédagogique &amp; infra Cloud HTTPS</strong> — persistance SQLite/SQLAlchemy (Carnet de règles réinjectées dans les missions du jour, lexique, XP, streak), profils isolés par <code>X-Remote-User</code> et déploiement Docker 3 conteneurs derrière <strong>Caddy HTTPS</strong> (Let’s Encrypt auto, rate limiting IA/audio distinct).</li>
+            </ul>
+
+            <div class="metrics" aria-label="Résultats mesurables de Talaqa">
+              <div class="metric">
+                <span class="metric__val">A1 → C1</span>
+                <span class="metric__lbl">5 paliers MSA · 3 modes de harakat · écrit &amp; vocal iOS</span>
+              </div>
+              <div class="metric">
+                <span class="metric__val">24</span>
+                <span class="metric__lbl">tests automatisés pytest (audio, tuteur, histoires, sécurité)</span>
+              </div>
+              <div class="metric">
+                <span class="metric__val">3</span>
+                <span class="metric__lbl">conteneurs en prod (Caddy HTTPS · Nginx PWA · FastAPI)</span>
+              </div>
+            </div>
+
+            <div class="project__foot">
+              <ul class="stack">
+                <li>Python</li><li>FastAPI</li><li>SQLAlchemy · SQLite</li><li>React 19</li><li>TypeScript</li><li>Vite PWA</li><li>Groq Whisper</li><li>Edge-TTS</li><li>Caddy HTTPS · Docker</li><li>pytest</li>
+              </ul>
+              <a class="btn btn--sm btn--em" href="#contact">
+                Dépôt privé · Démo sur demande
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <aside class="project__aside">
+            <div class="phone-trio" aria-label="Captures réelles de la PWA Talaqa sur mobile">
+              <figure class="phone-card">
+                <button class="shot__btn shot__btn--phone" type="button"
+                        data-zoom="assets/img/talaqa-home.png"
+                        data-caption="Talaqa (Accueil PWA) — Mission du jour ciblée sur les règles à consolider, barre XP, série quotidienne et sélecteur de harakat (Complets / Partiels / Sans voyelles)."
+                        aria-label="Agrandir la capture d’écran d’accueil de Talaqa">
+                  <img src="assets/img/talaqa-home.png"
+                       alt="Écran d'accueil mobile Talaqa : mission du jour, progression XP et affichage des harakat"
+                       width="430" height="860" loading="lazy" decoding="async">
+                  <span class="shot__hint" aria-hidden="true">Zoom</span>
+                </button>
+                <figcaption>Accueil &amp; Mission</figcaption>
+              </figure>
+
+              <figure class="phone-card">
+                <button class="shot__btn shot__btn--phone" type="button"
+                        data-zoom="assets/img/talaqa-chat.png"
+                        data-caption="Talaqa (Dialogue &amp; Coach grammatical) — Échange en arabe MSA vocalisé, lecture audio lente/normale, correction grammaticale non-intrusive, vocabulaire du tour et saisie micro Whisper."
+                        aria-label="Agrandir la capture d’écran du dialogue et du coach grammatical de Talaqa">
+                  <img src="assets/img/talaqa-chat.png"
+                       alt="Écran dialogue mobile Talaqa : bulles en arabe MSA, carte Coach grammatical et bouton micro"
+                       width="430" height="860" loading="lazy" decoding="async">
+                  <span class="shot__hint" aria-hidden="true">Zoom</span>
+                </button>
+                <figcaption>Dialogue &amp; Coach</figcaption>
+              </figure>
+
+              <figure class="phone-card">
+                <button class="shot__btn shot__btn--phone" type="button"
+                        data-zoom="assets/img/talaqa-story.png"
+                        data-caption="Talaqa (Histoires &amp; Textes) — Récit adapté au niveau avec lecture audio complète ou par paragraphe, mode Écoute seule, traduction à la demande et questions de compréhension."
+                        aria-label="Agrandir la capture d’écran du module Histoires et Textes de Talaqa">
+                  <img src="assets/img/talaqa-story.png"
+                       alt="Écran Histoires et Textes mobile Talaqa : récit vocalisé de l'Imam Al-Bukhârî et bouton Écoute seule"
+                       width="430" height="860" loading="lazy" decoding="async">
+                  <span class="shot__hint" aria-hidden="true">Zoom</span>
+                </button>
+                <figcaption>Histoires &amp; Audio</figcaption>
+              </figure>
+            </div>
+
+            <div class="mini mini--gold">
+              <p class="mini__lbl">Résultat</p>
+              <p class="mini__txt"><strong>Usage quotidien réel en PWA iPhone (4G/5G)&nbsp;:</strong> chaque erreur est enregistrée automatiquement dans le Carnet et réinjectée dans le prompt des sessions suivantes jusqu’à maîtrise.</p>
+            </div>
+          </aside>
+        </article>
+
         <article class="project project--featured" data-spotlight data-reveal>
           <div class="project__main">
             <p class="project__meta">
-              <span class="tag tag--em">01 · IA / RAG</span>
+              <span class="tag tag--em">03 · IA / RAG Local</span>
               <span class="project__year">2026</span>
             </p>
             <h3 class="project__title">LocalArabi_RAG</h3>
@@ -256,7 +438,7 @@
         <article class="project" data-spotlight data-reveal>
           <div class="project__main">
             <p class="project__meta">
-              <span class="tag tag--em">02 · Desktop Python</span>
+              <span class="tag tag--em">04 · Desktop Python</span>
               <span class="project__year">2026</span>
             </p>
             <h3 class="project__title">NeuroPlanner</h3>
@@ -309,7 +491,7 @@
         <article class="project" data-spotlight data-reveal>
           <div class="project__main">
             <p class="project__meta">
-              <span class="tag tag--em">03 · Desktop Rust</span>
+              <span class="tag tag--em">05 · Desktop Rust</span>
               <span class="project__year">2026</span>
             </p>
             <h3 class="project__title">SilenceLess</h3>
@@ -362,7 +544,7 @@
         <article class="project" data-spotlight data-reveal>
           <div class="project__main">
             <p class="project__meta">
-              <span class="tag tag--em">04 · Backend Java</span>
+              <span class="tag tag--em">06 · Backend Java</span>
               <span class="project__year">2026</span>
             </p>
             <h3 class="project__title">ARChecker</h3>
@@ -401,7 +583,7 @@
         <article class="project" data-spotlight data-reveal>
           <div class="project__main">
             <p class="project__meta">
-              <span class="tag tag--em">05 · Robotique / Vision</span>
+              <span class="tag tag--em">07 · Robotique / Vision</span>
               <span class="project__year">2024</span>
             </p>
             <h3 class="project__title">DroneApp</h3>
@@ -453,23 +635,23 @@
       <div class="cards">
         <article class="card" data-spotlight data-reveal style="--d:0ms">
           <span class="card__num">01</span>
-          <h3>IA locale et cloud</h3>
-          <p>Ollama, <code>bge-m3</code>, Spring AI pour la souveraineté&nbsp;; GCP pour la puissance de calcul quand le volume l’exige. L’infrastructure suit la donnée, pas l’inverse.</p>
+          <h3>IA appliquée &amp; RAG fiable</h3>
+          <p>RAG hybride (<code>pgvector</code>, <code>pg_trgm</code>, BM25, <code>bge-m3</code>), vérification déterministe des citations, pipelines vocaux (Whisper + Edge-TTS), Ollama en local ou API/GCP à l’échelle.</p>
           <ul class="ticks">
-            <li>RAG, embeddings, récupération hybride</li>
-            <li>Déploiement local ou sur infrastructure cloud</li>
-            <li>Évaluation : hit@k, MRR, fidélité</li>
+            <li>Anti-hallucination : preuve verbatim page &amp; ligne</li>
+            <li>Structured output Pydantic &amp; Spring AI</li>
+            <li>Évaluation : hit@k, MRR, jeux de tests</li>
           </ul>
         </article>
 
         <article class="card" data-spotlight data-reveal style="--d:80ms">
           <span class="card__num">02</span>
-          <h3>Backends qui tiennent</h3>
-          <p>API FastAPI et Spring Boot avec authentification, limitation de débit, erreurs normalisées et documentation OpenAPI générée.</p>
+          <h3>Full-stack &amp; backends en prod</h3>
+          <p>API FastAPI et Spring Boot durcies, frontends Next.js 15 / React 19 PWA, authentification proxy, limitation de débit, reverse proxy Caddy HTTPS et Docker Compose.</p>
           <ul class="ticks">
-            <li>JWT, hachage, fenêtre glissante</li>
-            <li>Contrats typés, DTO, validation</li>
-            <li>Docker multi-étapes</li>
+            <li>JWT, proxy-secret HMAC, fenêtre glissante</li>
+            <li>Contrats typés TypeScript ↔ Pydantic / DTO</li>
+            <li>Caddy HTTPS auto, réseaux Docker isolés</li>
           </ul>
         </article>
 
@@ -544,9 +726,20 @@
         <li class="timeline--now" data-reveal>
           <span class="timeline__year">2026</span>
           <div>
-            <h3>Développement application Android</h3>
-            <p class="exp__org">SilenceLess · Rust &amp; Kotlin · projet personnel, Remotely · déc. 2026</p>
-            <p>Conception et développement d’un outil automatisé de suppression des silences dans les fichiers audio et vidéo, pensé pour les conférenciers qui diffusent leurs interventions sur les réseaux sociaux.</p>
+            <h3>Ingénierie IA &amp; produits déployés — Al-Warrâq &amp; Talaqa</h3>
+            <p class="exp__org">Python · FastAPI · PostgreSQL pgvector · Next.js 15 · React PWA · Docker · Caddy HTTPS · déc. 2026</p>
+            <ul class="exp__list">
+              <li><strong>Al-Warrâq</strong> — moteur RAG zéro-hallucination sur corpus arabe classique (<em>Al-Maktaba Al-Shamila</em>) avec vérificateur déterministe mot-pour-mot page/ligne et lecteur split-view.</li>
+              <li><strong>Talaqa</strong> — PWA mobile-first d’apprentissage de l’arabe MSA déployée en HTTPS (Groq Whisper STT, Edge-TTS, coach grammatical Pydantic, mémoire pédagogique SQLite multi-utilisateurs).</li>
+            </ul>
+          </div>
+        </li>
+        <li data-reveal>
+          <span class="timeline__year">2026</span>
+          <div>
+            <h3>Développement application desktop &amp; audio — SilenceLess</h3>
+            <p class="exp__org">Rust · Tauri · Python · projet personnel · nov. 2026</p>
+            <p>Conception et développement d’un outil automatisé de suppression des silences en flux (~7&nbsp;Mo de RAM sur 3&nbsp;h d’audio), pensé pour les conférenciers qui diffusent leurs interventions.</p>
           </div>
         </li>
         <li data-reveal>
@@ -622,13 +815,13 @@
         </details>
 
         <details class="faq__item" data-reveal>
-          <summary>Les dépôts sont-ils réutilisables ?</summary>
-          <div class="faq__body"><p>Quatre le sont, avec leur README, leur configuration et leurs tests. SilenceLess est sous licence propriétaire : le dépôt sert de vitrine technique, pas de base de code à réutiliser.</p></div>
+          <summary>Les dépôts sont-ils publics et réutilisables ?</summary>
+          <div class="faq__body"><p>Quatre dépôts (LocalArabi_RAG, NeuroPlanner, ARChecker, DroneApp) sont publics avec README, configuration et tests. SilenceLess est sous licence propriétaire (vitrine technique). <strong>Al-Warrâq</strong> et <strong>Talaqa</strong> sont hébergés sur dépôts privés en production — une démo technique et une revue d’architecture sont disponibles sur demande.</p></div>
         </details>
 
         <details class="faq__item" data-reveal>
           <summary>Quel est ton stack principal aujourd’hui ?</summary>
-          <div class="faq__body"><p>Python pour l’IA, FastAPI et les outils&nbsp;; Java&nbsp;21 + Spring Boot quand il faut un backend typé et documenté&nbsp;; Rust + Tauri quand il faut un exécutable léger et rapide. GCP quand le calcul doit passer à l’échelle, et TypeScript avec Tailwind pour les interfaces web.</p></div>
+          <div class="faq__body"><p>Python + FastAPI + PostgreSQL <code>pgvector</code> pour les systèmes d’IA, le RAG et les pipelines vocaux&nbsp;; Next.js 15 / React 19 / TypeScript pour les interfaces et PWA&nbsp;; Java&nbsp;21 + Spring Boot / Spring AI pour les backends d’entreprise typés&nbsp;; Rust + Tauri pour le natif performant. Déploiement Docker, Caddy HTTPS ou GCP selon la contrainte.</p></div>
         </details>
 
         <details class="faq__item" data-reveal>
@@ -683,7 +876,7 @@
         <span class="brand__mark" aria-hidden="true">Y</span>
         <div>
           <p class="foot__name">Youssef El Balibouhousse</p>
-          <p class="foot__role">Développeur full-stack · Systèmes d’IA</p>
+          <p class="foot__role">Ingénieur Logiciel &amp; IA · Forward Deployed Engineer</p>
         </div>
       </div>
       <nav class="foot__nav" aria-label="Liens de pied de page">
@@ -709,6 +902,7 @@
     <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
   </button>
   <img id="lightbox-img" alt="Capture d’écran agrandie">
+  <p class="lightbox__caption" id="lightbox-caption" hidden></p>
 </dialog>
 
 <script src="assets/app.js" defer></script>
